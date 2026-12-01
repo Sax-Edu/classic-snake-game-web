@@ -36,6 +36,7 @@ public class SnakeController {
         return getTopScores();
     }
 
+
     private List<ScoreEntry> getTopScores() {
         return highScores.stream()
                 .sorted(Comparator.comparingInt(ScoreEntry::score).reversed())
